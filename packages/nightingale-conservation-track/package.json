@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-conservation-track",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Track for showing residue probabilities on individual sequence positions.",
   "files": [
     "dist",
