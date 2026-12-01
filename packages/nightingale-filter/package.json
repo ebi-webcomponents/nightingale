@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-filter",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Filter component",
   "files": [
     "dist",

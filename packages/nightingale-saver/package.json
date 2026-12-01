@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-saver",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Saver component for Nightingale components",
   "files": [
     "dist",

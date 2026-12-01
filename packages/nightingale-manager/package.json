@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-manager",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Event bus component for Nightnale",
   "main": "dist/index.js",
   "module": "dist/index.js",

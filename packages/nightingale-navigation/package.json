@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-navigation",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Navigation component for the Nightingale tool",
   "main": "dist/index.js",
   "module": "dist/index.js",

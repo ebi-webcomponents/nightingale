@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-colored-sequence",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Track that colors each base by a given function. The default function is hydrophobicity",
   "files": [
     "dist",

@@ -1,6 +1,6 @@
 {
   "name": "@nightingale-elements/nightingale-sequence",
-  "version": "5.11.0",
+  "version": "5.12.0",
   "description": "Sequence component for the Nightingale tool",
   "files": [
     "dist",
