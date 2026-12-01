@@ -7,7 +7,7 @@ jest.mock("dompurify", () => ({
 }));
 
 import NightingaleStructure from "../src/index";
-// eslint-disable-next-line @typescript-eslint/no-var-requires
+// eslint-disable-next-line @typescript-eslint/no-require-imports
 const pdbeMolstarStyles = require("./stubs/pdbe-molstar-css.js").default;
 
 const STYLE_ID = "nightingale-pdbe-molstar-styles";

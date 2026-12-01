@@ -1,9 +1,7 @@
 import { customElement, property } from "lit/decorators.js";
 import { scaleLinear, Selection } from "d3";
 
-import NightingaleSequence, {
-  SequenceBaseType,
-} from "@nightingale-elements/nightingale-sequence";
+import NightingaleSequence from "@nightingale-elements/nightingale-sequence";
 import { bindEvents } from "@nightingale-elements/nightingale-new-core";
 
 import ColorScaleParser from "./utils/ColorScaleParser";
@@ -47,12 +45,6 @@ class NightingaleColoredSequence extends NightingaleSequence {
   #gradient?: Selection<
     SVGLinearGradientElement,
     unknown,
-    HTMLElement | SVGElement | null,
-    unknown
-  >;
-  #seq_bg?: Selection<
-    SVGGElement,
-    SequenceBaseType | unknown,
     HTMLElement | SVGElement | null,
     unknown
   >;
