@@ -10,7 +10,7 @@ import NightingaleStructure from "../src/index";
 import { ALPHAMISSENSE_THEME } from "../src/alphamissense";
 import { MAQualityAssessment } from "molstar/lib/extensions/model-archive/quality-assessment/behavior";
 import { PluginConfig } from "molstar/lib/mol-plugin/config";
-// eslint-disable-next-line @typescript-eslint/no-var-requires
+// eslint-disable-next-line @typescript-eslint/no-require-imports
 const { PDBeMolstarPlugin } = require("./stubs/pdbe-molstar-viewer.js");
 
 /** Let the lit update cycle, fetches and the viewer's async init settle. */

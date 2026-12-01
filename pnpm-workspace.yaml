@@ -12,8 +12,10 @@ packages:
 # are enabled; @scarf/scarf (telemetry) and es5-ext (a donation banner) are
 # explicitly denied so they stop being re-proposed on install.
 allowBuilds:
+  '@parcel/watcher': false
   "@scarf/scarf": false
   "@swc/core": true
   es5-ext: false
   esbuild: true
   nx: true
+  rs-module-lexer: true

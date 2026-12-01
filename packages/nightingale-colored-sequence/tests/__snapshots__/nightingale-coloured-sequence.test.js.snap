@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`nightingale-colored-sequence tests it should display the colored sequence correctly 1`] = `
 <nightingale-colored-sequence
@@ -19,6 +19,7 @@ exports[`nightingale-colored-sequence tests it should display the colored sequen
     class="container"
     height="40"
     id=""
+    style="-webkit-tap-highlight-color: rgba(0, 0, 0, 0);"
     width="800"
   >
     <g
