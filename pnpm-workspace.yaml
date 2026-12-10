@@ -18,4 +18,4 @@ allowBuilds:
   es5-ext: false
   esbuild: true
   nx: true
-  rs-module-lexer: true
+  rs-module-lexer: false
