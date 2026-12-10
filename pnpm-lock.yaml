@@ -65,6 +65,9 @@ importers:
       '@types/d3':
         specifier: 7.4.3
         version: 7.4.3
+      '@types/d3-scale':
+        specifier: 4.0.8
+        version: 4.0.8
       '@types/jest':
         specifier: 30.0.0
         version: 30.0.0
@@ -194,6 +197,9 @@ importers:
       d3:
         specifier: 7.9.0
         version: 7.9.0
+      d3-scale:
+        specifier: 4.0.2
+        version: 4.0.2
 
   packages/nightingale-conservation-track:
     dependencies:

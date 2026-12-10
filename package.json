@@ -44,6 +44,7 @@
     "@storybook/theming": "8.6.19",
     "@storybook/web-components-webpack5": "8.6.19",
     "@types/d3": "7.4.3",
+    "@types/d3-scale": "4.0.8",
     "@types/jest": "30.0.0",
     "@types/lodash-es": "4.17.12",
     "@types/node": "26.6.11",

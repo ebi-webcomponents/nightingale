@@ -1,5 +1,6 @@
 import { customElement, property } from "lit/decorators.js";
-import { scaleLinear, Selection } from "d3";
+import type { Selection } from "d3";
+import { scaleLinear } from "d3-scale";
 
 import NightingaleSequence from "@nightingale-elements/nightingale-sequence";
 import { bindEvents } from "@nightingale-elements/nightingale-new-core";
