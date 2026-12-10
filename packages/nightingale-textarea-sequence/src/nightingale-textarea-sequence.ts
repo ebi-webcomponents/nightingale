@@ -156,11 +156,10 @@ class TextareaSequence extends withDimensions(NightingaleElement) {
     `;
   }
   override firstUpdated() {
-    Quill.register("modules/formatter", (quill: Q.Quill) => {
-      quill.on(
-        "text-change",
-        debounce(() => this.format(), DEBOUNCE_TIME),
-      );
+    const format = debounce(() => this.format(), DEBOUNCE_TIME);
+    // Quill instantiates modules with `new`, so this can't be an arrow function
+    Quill.register("modules/formatter", function formatter(quill: Q.Quill) {
+      quill.on("text-change", format);
     });
     if (this.#container.value) {
       this.quill = new Quill(this.#container.value, {

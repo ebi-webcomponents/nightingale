@@ -3,6 +3,7 @@ import { html } from "lit-html";
 import "../../packages/nightingale-navigation/src/index.ts";
 import "../../packages/nightingale-overlay/src/index.ts";
 import "../../packages/nightingale-manager/src/index.ts";
+import "../../packages/nightingale-sequence/src/index.ts";
 
 export default {
   title: "Components/Utils/Overlay",
