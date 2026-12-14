@@ -1,6 +1,10 @@
 import { Meta, Story } from "@storybook/web-components";
 import { range, rgb } from "d3";
 import { html } from "lit-html";
+import "../../packages/nightingale-manager/src/index";
+import "../../packages/nightingale-navigation/src/index";
+import "../../packages/nightingale-saver/src/index";
+import "../../packages/nightingale-sequence/src/index";
 import "../../packages/nightingale-track-canvas/src/index";
 
 

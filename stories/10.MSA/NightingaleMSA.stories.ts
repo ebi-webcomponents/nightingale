@@ -3,6 +3,7 @@ import { html } from "lit-html";
 import "../../packages/nightingale-msa/src/index.ts";
 import "../../packages/nightingale-navigation/src/index.ts";
 import "../../packages/nightingale-manager/src/index.ts";
+import "../../packages/nightingale-links/src/index.ts";
 
 import { defaultSchemes } from "../../packages/nightingale-msa/src/colorschemes";
 

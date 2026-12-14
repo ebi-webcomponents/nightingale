@@ -1,5 +1,10 @@
 import { type ArgTypes, Meta, Story } from "@storybook/web-components";
 import { html } from "lit-html";
+import "../../packages/nightingale-linegraph-track/src/index";
+import "../../packages/nightingale-manager/src/index";
+import "../../packages/nightingale-navigation/src/index";
+import "../../packages/nightingale-saver/src/index";
+import "../../packages/nightingale-sequence/src/index";
 import "../../packages/nightingale-conservation-track/src/index";
 import { type SequenceConservationData } from "../../packages/nightingale-conservation-track/src/nightingale-conservation-track";
 import sampleConservationData from "../../packages/nightingale-conservation-track/tests/mockData/sample-conservation-data.json";

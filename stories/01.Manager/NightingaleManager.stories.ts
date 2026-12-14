@@ -9,6 +9,8 @@ import "../../packages/nightingale-interpro-track/src/index.ts";
 import "../../packages/nightingale-saver/src/index.ts";
 import "../../packages/nightingale-overlay/src/index.ts";
 import "../../packages/nightingale-structure/src/index.ts";
+import "../../packages/nightingale-linegraph-track/src/index.ts";
+import "../../packages/nightingale-sequence-heatmap/src/index.ts";
 import "../../packages/nightingale-logo-track/src/index";
 
 import iproData from "../../packages/nightingale-interpro-track/tests/mockData/interpro-IPR016039.json";

@@ -1,6 +1,10 @@
 import { type createEvent } from "@nightingale-elements/nightingale-new-core";
 import { type ArgTypes, Meta, Story } from "@storybook/web-components";
 import { html } from "lit-html";
+import "../../packages/nightingale-manager/src/index";
+import "../../packages/nightingale-navigation/src/index";
+import "../../packages/nightingale-saver/src/index";
+import "../../packages/nightingale-sequence/src/index";
 import "../../packages/nightingale-boxplot-track/src/index";
 import NightingaleBoxplotTrack, { type BoxplotData, ZoomedOutOutlineOptions } from "../../packages/nightingale-boxplot-track/src/nightingale-boxplot-track";
 import sampleBoxplotData from "../../packages/nightingale-boxplot-track/tests/mockData/sample-1.json";

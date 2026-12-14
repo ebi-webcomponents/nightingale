@@ -1,6 +1,8 @@
 import { Meta, Story } from "@storybook/web-components";
 import { html } from "lit-html";
 import { range } from "lodash-es";
+import "../../packages/nightingale-manager/src/index";
+import "../../packages/nightingale-sequence/src/index";
 import "../../packages/nightingale-navigation/src/index";
 import "../../packages/nightingale-scrollbox/src/index";
 import type { NightingaleScrollbox, NightingaleScrollboxItem } from "../../packages/nightingale-scrollbox/src/index";
