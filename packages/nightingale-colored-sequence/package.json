@@ -21,7 +21,8 @@
   "dependencies": {
     "@nightingale-elements/nightingale-new-core": "workspace:^",
     "@nightingale-elements/nightingale-sequence": "workspace:^",
-    "d3": "7.9.0"
+    "d3": "7.9.0",
+    "d3-scale": "4.0.2"
   },
   "repository": {
     "type": "git",

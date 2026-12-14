@@ -7,7 +7,7 @@ jest.mock("dompurify", () => ({
 }));
 
 import NightingaleStructure from "../src/index";
-// eslint-disable-next-line @typescript-eslint/no-var-requires
+// eslint-disable-next-line @typescript-eslint/no-require-imports
 const { PDBeMolstarPlugin } = require("./stubs/pdbe-molstar-viewer.js");
 
 /** Let the lit update cycle, fetches and the viewer's async init settle. */

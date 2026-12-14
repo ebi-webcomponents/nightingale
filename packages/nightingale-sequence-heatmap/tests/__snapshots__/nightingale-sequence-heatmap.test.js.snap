@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`nightingale-sequence-heatmap tests it should display the sequence correctly after highlight 1`] = `
 <nightingale-sequence-heatmap
