@@ -1,5 +1,5 @@
 import { customElement } from "lit/decorators.js";
-import { CustomElementDecorator } from "lit/decorators";
+import { CustomElementDecorator } from "lit/decorators.js";
 
 type Constructor<T> = {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

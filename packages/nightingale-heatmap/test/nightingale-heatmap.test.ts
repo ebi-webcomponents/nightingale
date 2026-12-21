@@ -1,5 +1,5 @@
 import NightingaleHeatmap from "../dist/index";
-import * as data from "./contact-map.json";
+import data from "./contact-map.json";
 let rendered: NightingaleHeatmap;
 
 describe("nightingale-heatmap tests", () => {

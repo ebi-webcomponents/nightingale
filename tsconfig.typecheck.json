@@ -14,7 +14,9 @@
     "declaration": false,
     "declarationMap": false,
     "sourceMap": false,
-    "inlineSources": false
+    "inlineSources": false,
+    // For the tests. TypeScript 6 includes no @types package by default.
+    "types": ["jest", "node"]
   },
   "include": [
     "packages/*/src/**/*.ts",

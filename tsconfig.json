@@ -1,8 +1,10 @@
 {
   "compilerOptions": {
+    // Each package sets its own, "./src"; this one is for the tests.
+    "rootDir": ".",
     "target": "es2019",
     "module": "ES2020",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "noEmitOnError": true,
     "skipLibCheck": true,
     "declaration": true,
@@ -12,7 +14,7 @@
     "lib": ["es2019", "dom", "dom.iterable"],
     "strict": true,
     "noImplicitOverride": true,
-    "esModuleInterop": false,
+    "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "allowJs": true, // Required by ts-jest to transform lit
     "experimentalDecorators": true,

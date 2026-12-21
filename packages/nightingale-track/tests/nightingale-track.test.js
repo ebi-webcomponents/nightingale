@@ -1,5 +1,5 @@
 import "../dist/index";
-import * as data from "./mockData/data.json";
+import data from "./mockData/data.json";
 
 let rendered;
 
