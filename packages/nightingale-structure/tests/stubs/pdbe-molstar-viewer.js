@@ -1,4 +1,4 @@
-// Stand-in for `pdbe-molstar/lib/viewer`. The real plugin pulls in the whole of
+// Stand-in for `pdbe-molstar/lib`. The real plugin pulls in the whole of
 // molstar (a 4.5MB bundle) and needs WebGL, neither of which jsdom can carry, so
 // the component's wiring is tested against this instead. Mapped in via
 // `moduleNameMapper` in jest.config.js.

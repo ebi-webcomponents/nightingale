@@ -1,7 +1,10 @@
-// Import the plugin class from `lib/viewer` (not `lib`): the `lib` entrypoint
-// additionally imports an SCSS stylesheet as a side effect, which the bundler
-// can't handle and which we don't want (the CSS is injected separately).
-import { PDBeMolstarPlugin } from "pdbe-molstar/lib/viewer";
+// Import the plugin class from the `lib` entrypoint, not `lib/viewer`: since
+// 3.13 pdbe-molstar ships ES modules whose imports are circular (viewer -> its
+// extensions -> index -> viewer), and only evaluate in a working order when the
+// index comes first; starting from the viewer throws "Cannot access
+// 'PDBeMolstarPlugin' before initialization". The index also imports an SCSS
+// stylesheet, which rollup.config.mjs stubs (the CSS is injected separately).
+import { PDBeMolstarPlugin } from "pdbe-molstar/lib";
 import { SIFTSMapping } from "pdbe-molstar/lib/sifts-mapping";
 import type { InitParams } from "pdbe-molstar/lib/spec";
 import type { EventDetail } from "pdbe-molstar/lib/loci-details";

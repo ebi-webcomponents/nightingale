@@ -35,7 +35,7 @@ module.exports = {
     // canvas; neither survives jsdom, so its tests run against stand-ins.
     "^pdbe-molstar/build/.*\\.css$":
       "<rootDir>/packages/nightingale-structure/tests/stubs/pdbe-molstar-css.js",
-    "^pdbe-molstar/lib/viewer$":
+    "^pdbe-molstar/lib$":
       "<rootDir>/packages/nightingale-structure/tests/stubs/pdbe-molstar-viewer.js",
     "^pdbe-molstar/lib/sifts-mapping$":
       "<rootDir>/packages/nightingale-structure/tests/stubs/pdbe-molstar-sifts-mapping.js",
