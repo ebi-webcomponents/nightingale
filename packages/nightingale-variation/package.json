@@ -42,7 +42,7 @@
   "dependencies": {
     "@nightingale-elements/nightingale-new-core": "workspace:^",
     "@nightingale-elements/nightingale-track": "workspace:^",
-    "d3": "7.8.5",
+    "d3": "7.9.0",
     "lodash-es": "^4.18.1"
   }
 }
