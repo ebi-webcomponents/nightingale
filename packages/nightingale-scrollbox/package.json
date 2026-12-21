@@ -36,6 +36,6 @@
   "sideEffects": false,
   "dependencies": {
     "@nightingale-elements/nightingale-new-core": "workspace:^",
-    "dompurify": "^3.0.0"
+    "dompurify": "^3.5.1"
   }
 }
