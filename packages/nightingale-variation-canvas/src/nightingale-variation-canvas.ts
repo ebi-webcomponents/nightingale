@@ -327,8 +327,8 @@ export default class NightingaleVariationCanvas extends withCanvas(
     return hit;
   }
 
-  private bindEvents<T extends BaseType>(
-    target: Selection<T, unknown, BaseType, unknown>,
+  private bindEvents(
+    target: Selection<SVGSVGElement, unknown, BaseType, unknown>,
   ): void {
     target.on("click.NightingaleVariationCanvas", (event: MouseEvent) =>
       this.handleClick(event),
@@ -341,8 +341,8 @@ export default class NightingaleVariationCanvas extends withCanvas(
     );
   }
 
-  private unbindEvents<T extends BaseType>(
-    target: Selection<T, unknown, BaseType, unknown>,
+  private unbindEvents(
+    target: Selection<SVGSVGElement, unknown, BaseType, unknown>,
   ): void {
     target.on("click.NightingaleVariationCanvas", null);
     target.on("mousemove.NightingaleVariationCanvas", null);

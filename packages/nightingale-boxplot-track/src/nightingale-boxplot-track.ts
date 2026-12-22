@@ -613,13 +613,13 @@ export default class NightingaleBoxplotTrack extends withCanvas(
   }
 
 
-  private bindEvents<T extends BaseType>(target: Selection<T, unknown, BaseType, unknown>): void {
+  private bindEvents(target: Selection<SVGSVGElement, unknown, BaseType, unknown>): void {
     target.on("click.NightingaleBoxplotTrack", (event: MouseEvent) => this.handleClick(event));
     target.on("mousemove.NightingaleBoxplotTrack", (event: MouseEvent) => this.handleMousemove(event));
     target.on("mouseout.NightingaleBoxplotTrack", (event: MouseEvent) => this.handleMouseout(event));
   }
 
-  private unbindEvents<T extends BaseType>(target: Selection<T, unknown, BaseType, unknown>): void {
+  private unbindEvents(target: Selection<SVGSVGElement, unknown, BaseType, unknown>): void {
     target.on("click.NightingaleBoxplotTrack", null);
     target.on("mousemove.NightingaleBoxplotTrack", null);
     target.on("mouseout.NightingaleBoxplotTrack", null);
