@@ -1,7 +1,7 @@
 const heatmapStyles = `
 /**
  * heatmap-component
- * @version 1.2.0
+ * @version 1.3.0
  * @link https://github.com/PDBeurope/heatmap-component
  * @license Apache-2.0
  */
@@ -18,13 +18,46 @@ const heatmapStyles = `
 }
 
 .heatmap-canvas-div {
-    /* Set background-color here to change the background of the heatmap */
+    /** Set background-color here to change the background of the heatmap */
     background-color: none;
+
+    position: absolute;
+    /** Set top margin of the heatmap canvas within the main div, to make space for axis */
+    top: 0;
+    /** Set bottom margin of the heatmap canvas within the main div, to make space for axis */
+    bottom: 0;
+    /** Set left margin of the heatmap canvas within the main div, to make space for axis */
+    left: 0;
+    /** Set right margin of the heatmap canvas within the main div, to make space for axis */
+    right: 0;
 }
 
 .heatmap-svg[pointing-data] {
     /** Show "pointer" cursor when hovering over a cell with data */
     cursor: pointer;
+}
+
+
+/* Axes extension */
+
+.heatmap-axes {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+
+    /* Hide D3-native domain indicator */
+    .domain {
+        display: none;
+    }
+
+    /* Style manually added domain indicators */
+    .heatmap-domain {
+        fill: none;
+        stroke: currentColor;
+    }
 }
 
 
@@ -50,15 +83,15 @@ const heatmapStyles = `
 
 .heatmap-tooltip-box,
 .heatmap-pinned-tooltip-box {
-    z-index: 0;
+    z-index: 1;
     /* Avoid tooltip flickering */
     pointer-events: none;
 }
 
 .heatmap-tooltip-content,
 .heatmap-pinned-tooltip-content {
-    margin-left: var(--tooltip-offset-x);
-    margin-bottom: var(--tooltip-offset-y);
+    margin-inline: var(--tooltip-offset-x);
+    margin-block: var(--tooltip-offset-y);
     border: solid black 1px;
     padding-block: 0.35em;
     padding-inline: 0.7em;
@@ -70,8 +103,8 @@ const heatmapStyles = `
 
 .heatmap-pinned-tooltip-close {
     position: absolute;
-    top: -8px;
-    right: -8px;
+    top: calc(var(--tooltip-offset-y) - 8px);
+    right: calc(var(--tooltip-offset-x) - 8px);
     width: 16px;
     height: 16px;
     border-radius: 1000px;
@@ -79,6 +112,12 @@ const heatmapStyles = `
     border: solid black 1px;
     pointer-events: initial;
     cursor: pointer;
+
+    /** Move close button to top left, if the pin is in top right */
+    .direction-bottom-left & {
+        left: calc(var(--tooltip-offset-x) - 8px);
+        right: unset;
+    }
 }
 
 .heatmap-pinned-tooltip-close svg {
@@ -96,6 +135,26 @@ const heatmapStyles = `
     width: calc(var(--tooltip-offset-x) / 0.6);
     height: calc(var(--tooltip-offset-y) / 0.6);
     z-index: -1;
+
+    .direction-top-left & {
+        transform: rotateY(180deg);
+        left: unset;
+        right: 0px;
+    }
+
+    .direction-bottom-right & {
+        bottom: unset;
+        top: 0px;
+        transform: rotateX(180deg);
+    }
+
+    .direction-bottom-left & {
+        left: unset;
+        right: 0px;
+        bottom: unset;
+        top: 0px;
+        transform: rotate(180deg);
+    }
 }
 
 .heatmap-pinned-tooltip-pin svg {
@@ -153,6 +212,22 @@ const heatmapStyles = `
 .heatmap-brush-close .circle {
     fill: white;
     stroke: white;
+}
+
+
+/* Regions extension */
+
+.heatmap-region-x,
+.heatmap-region-y,
+.heatmap-region-xy {
+    fill: none;
+    stroke: black;
+    /** Visible stroke width will be half of \`stroke-width\` value, because of \`clip-path: content-box;\` */
+    stroke-width: 2px;
+    /** Override this to set border dash pattern */
+    stroke-dasharray: none;
+    /** Avoid region stroke overflowing to neighboring cells, avoid interference of strokes of neighboring regions */
+    clip-path: content-box;
 }
 `;
 export default heatmapStyles;

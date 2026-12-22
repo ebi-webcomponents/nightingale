@@ -339,13 +339,13 @@ export default class NightingaleConservationTrack extends withCanvas(
   }
 
 
-  private bindEvents<T extends BaseType>(target: Selection<T, unknown, BaseType, unknown>): void {
+  private bindEvents(target: Selection<SVGSVGElement, unknown, BaseType, unknown>): void {
     target.on("click.NightingaleConservationTrack", (event: MouseEvent) => this.handleClick(event));
     target.on("mousemove.NightingaleConservationTrack", (event: MouseEvent) => this.handleMousemove(event));
     target.on("mouseout.NightingaleConservationTrack", (event: MouseEvent) => this.handleMouseout(event));
   }
 
-  private unbindEvents<T extends BaseType>(target: Selection<T, unknown, BaseType, unknown>): void {
+  private unbindEvents(target: Selection<SVGSVGElement, unknown, BaseType, unknown>): void {
     target.on("click.NightingaleConservationTrack", null);
     target.on("mousemove.NightingaleConservationTrack", null);
     target.on("mouseout.NightingaleConservationTrack", null);

@@ -1,5 +1,5 @@
 import NightingaleSunburst from "../dist/index";
-import * as data from "./taxonomy.min.json";
+import data from "./taxonomy.min.json";
 
 let rendered: NightingaleSunburst;
 

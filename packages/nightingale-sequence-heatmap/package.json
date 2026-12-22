@@ -23,7 +23,7 @@
   "dependencies": {
     "@nightingale-elements/nightingale-new-core": "workspace:^",
     "d3": "7.9.0",
-    "heatmap-component": "1.2.0"
+    "heatmap-component": "1.3.0"
   },
   "publishConfig": {
     "access": "public"

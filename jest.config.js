@@ -19,15 +19,15 @@ module.exports = {
   // runs eslint and lit-analyzer. Note this leaves the *test* files themselves
   // unchecked.
   transform: {
-    "^.+\\.[tj]sx?$": ["ts-jest", { isolatedModules: true }],
+    "^.+\\.(mjs|[tj]sx?)$": ["ts-jest", { isolatedModules: true }],
   },
 
   // Deliberately empty: everything, including node_modules, is transformed.
   // Much of the dependency tree ships ESM that jest cannot load as-is —
   // lit and lit-html declare "type": "module", and d3 (plus all its d3-*
   // subpackages) and lodash-es use ESM syntax in .js files without declaring
-  // it — so excluding node_modules breaks them. This is cheap now that the
-  // transform above only transpiles.
+  // it, or ship .mjs files — so excluding node_modules breaks them. This is
+  // cheap now that the transform above only transpiles.
   transformIgnorePatterns: [],
 
   moduleNameMapper: {
@@ -35,7 +35,7 @@ module.exports = {
     // canvas; neither survives jsdom, so its tests run against stand-ins.
     "^pdbe-molstar/build/.*\\.css$":
       "<rootDir>/packages/nightingale-structure/tests/stubs/pdbe-molstar-css.js",
-    "^pdbe-molstar/lib/viewer$":
+    "^pdbe-molstar/lib$":
       "<rootDir>/packages/nightingale-structure/tests/stubs/pdbe-molstar-viewer.js",
     "^pdbe-molstar/lib/sifts-mapping$":
       "<rootDir>/packages/nightingale-structure/tests/stubs/pdbe-molstar-sifts-mapping.js",

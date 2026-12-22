@@ -41,7 +41,6 @@ const typescriptTranspilePlugin = {
         module: ts.ModuleKind.ES2020,
         experimentalDecorators: true,
         useDefineForClassFields: false,
-        esModuleInterop: false,
         allowSyntheticDefaultImports: true,
         importHelpers: false,
         inlineSources: true,

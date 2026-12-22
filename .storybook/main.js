@@ -60,8 +60,12 @@ module.exports = {
       include: path.resolve(__dirname, "../packages"),
       loader: "ts-loader",
       // transpile only — type-checking the whole tree here is unnecessary and
-      // memory-heavy.
-      options: { transpileOnly: true },
+      // memory-heavy. ts-loader uses the first package's tsconfig.json for all of
+      // them, so its `rootDir` has to be widened to the repository.
+      options: {
+        transpileOnly: true,
+        compilerOptions: { rootDir: path.resolve(__dirname, "..") },
+      },
     });
     // pdbe-molstar css/scss imported as raw strings (see comment above).
     config.module.rules.push({

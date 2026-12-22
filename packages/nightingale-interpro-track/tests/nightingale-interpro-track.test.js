@@ -1,7 +1,7 @@
 import "../dist/index";
-import * as iproData from "./mockData/interpro-IPR016039.json";
-import * as contributors from "./mockData/interpro-contributors.json";
-import * as residues from "./mockData/interpro-residues.json";
+import iproData from "./mockData/interpro-IPR016039.json";
+import contributors from "./mockData/interpro-contributors.json";
+import residues from "./mockData/interpro-residues.json";
 
 let rendered;
 

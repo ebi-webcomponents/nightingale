@@ -184,13 +184,13 @@ export default class NightingaleTrackCanvas extends withCanvas(NightingaleTrack)
     return last(fragments, isPointed);
   }
 
-  private bindEvents<T extends BaseType>(target: Selection<T, unknown, BaseType, unknown>): void {
+  private bindEvents(target: Selection<SVGSVGElement, unknown, BaseType, unknown>): void {
     target.on("click.NightingaleTrackCanvas", (event: MouseEvent) => this.handleClick(event));
     target.on("mousemove.NightingaleTrackCanvas", (event: MouseEvent) => this.handleMousemove(event));
     target.on("mouseout.NightingaleTrackCanvas", (event: MouseEvent) => this.handleMouseout(event));
   }
 
-  private unbindEvents<T extends BaseType>(target: Selection<T, unknown, BaseType, unknown>): void {
+  private unbindEvents(target: Selection<SVGSVGElement, unknown, BaseType, unknown>): void {
     target.on("click.NightingaleTrackCanvas", null);
     target.on("mousemove.NightingaleTrackCanvas", null);
     target.on("mouseout.NightingaleTrackCanvas", null);

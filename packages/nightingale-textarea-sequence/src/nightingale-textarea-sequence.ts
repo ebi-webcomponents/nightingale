@@ -1,4 +1,4 @@
-import * as Q from "quill";
+import Quill from "quill";
 import "quill/dist/quill.core.css";
 import debounce from "lodash-es/debounce";
 import { html } from "lit";
@@ -25,13 +25,11 @@ type FormatSequenceFunction = (
   options?: Record<string, unknown>,
 ) => string;
 
-const Quill = Q as unknown as typeof Q.Quill;
-
 const SHORT_DEBOUNCE_TIME = 50;
 const DEBOUNCE_TIME = 200;
 @customElement("nightingale-textarea-sequence")
 class TextareaSequence extends withDimensions(NightingaleElement) {
-  quill: Q.Quill | null = null;
+  quill: Quill | null = null;
 
   @property({ type: String })
   override id = "";
@@ -158,7 +156,7 @@ class TextareaSequence extends withDimensions(NightingaleElement) {
   override firstUpdated() {
     const format = debounce(() => this.format(), DEBOUNCE_TIME);
     // Quill instantiates modules with `new`, so this can't be an arrow function
-    Quill.register("modules/formatter", function formatter(quill: Q.Quill) {
+    Quill.register("modules/formatter", function formatter(quill: Quill) {
       quill.on("text-change", format);
     });
     if (this.#container.value) {
